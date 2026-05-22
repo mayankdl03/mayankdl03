@@ -23,32 +23,61 @@ Full-Stack Engineer with expertise in building **real-time collaborative systems
 
 ## 🛠️ Technical Skills
 
+<div align="center">
+
 ### **Programming Languages**
-Python • C++ • JavaScript • TypeScript • SQL • HTML • CSS
+<p align="center">
+<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/> </a>
+<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/> </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/> </a>
+<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="50" height="50"/> </a>
+<a href="https://www.w3schools.com/sql/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="sql" width="50" height="50"/> </a>
+<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/> </a>
+<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/> </a>
+</p>
 
 ### **Frontend Technologies**
-Next.js • React • TailwindCSS • TipTap • Y.js (CRDT) • Liveblocks
+<p align="center">
+<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50" height="50"/> </a>
+<a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="50" height="50"/> </a>
+<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="50" height="50"/> </a>
+</p>
 
 ### **Backend & Cloud Infrastructure**
-Node.js • Firebase (Realtime DB, Auth, Hosting) • Flask • RESTful APIs • Google Gemini API • WebRTC
+<p align="center">
+<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50" height="50"/> </a>
+<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="50" height="50"/> </a>
+<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="50" height="50"/> </a>
+<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="50" height="50"/> </a>
+<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="50" height="50"/> </a>
+</p>
 
-### **Databases & Services**
-Firebase • SQL • NoSQL • PostgreSQL alternatives
+### **AI/ML & Data Science**
+<p align="center">
+<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="50" height="50"/> </a>
+<a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="50" height="50"/> </a>
+<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="50" height="50"/> </a>
+<a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/numpy/numpy-original.svg" alt="numpy" width="50" height="50"/> </a>
+<a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="50" height="50"/> </a>
+</p>
 
-### **AI/ML & Computer Vision**
-TensorFlow • Keras • OpenCV • scikit-learn • NumPy • Pandas • ResNet50 • CNN
+### **DevOps & Developer Tools**
+<p align="center">
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="50" height="50"/> </a>
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="50" height="50"/> </a>
+<a href="https://vercel.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="vercel" width="50" height="50"/> </a>
+</p>
 
-### **DevOps & Tools**
-Git/GitHub • Docker • Vercel • Google Cloud • REST API Design • Microservices Architecture
+</div>
 
 ---
 
 ## 💼 Featured Projects
 
 ### **CodeClash** — Real-Time Competitive Programming Platform
-**Nov 2024 - Present** | [View Project](#)
+**Nov 2024 - Present**
 
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat&logo=typescript) ![Firebase](https://img.shields.io/badge/Firebase-orange?style=flat&logo=firebase) ![WebRTC](https://img.shields.io/badge/WebRTC-lightblue?style=flat)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat&logo=typescript) ![Firebase](https://img.shields.io/badge/Firebase-orange?style=flat&logo=firebase) ![WebRTC](https://img.shields.io/badge/WebRTC-lightblue?style=flat&logo=webrtc)
 
 **Key Achievements:**
 - Architected and deployed full-stack platform serving **500+ concurrent users** with **99.5% uptime**
@@ -62,9 +91,9 @@ Git/GitHub • Docker • Vercel • Google Cloud • REST API Design • Micros
 ---
 
 ### **CollabDoc** — Real-Time Collaborative Document Editor
-**Dec 2024 - Present** | [View Project](#)
+**Dec 2024 - Present**
 
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat&logo=typescript) ![Y.js](https://img.shields.io/badge/Y.js-CRDT-success?style=flat) ![Liveblocks](https://img.shields.io/badge/Liveblocks-purple?style=flat)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat&logo=typescript) ![Y.js](https://img.shields.io/badge/Y.js-CRDT-success?style=flat&logo=javascript) ![Liveblocks](https://img.shields.io/badge/Liveblocks-purple?style=flat)
 
 **Key Achievements:**
 - Developed enterprise-grade collaborative editor supporting **50+ simultaneous users** with **<50ms latency**
@@ -80,7 +109,7 @@ Git/GitHub • Docker • Vercel • Google Cloud • REST API Design • Micros
 ### **Plant Disease Detection System** — Deep Learning Classification
 **Mar 2023 - May 2023**
 
-![Python](https://img.shields.io/badge/Python-blue?style=flat&logo=python) ![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?style=flat&logo=tensorflow) ![Flask](https://img.shields.io/badge/Flask-white?style=flat&logo=flask)
+![Python](https://img.shields.io/badge/Python-blue?style=flat&logo=python) ![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?style=flat&logo=tensorflow) ![Flask](https://img.shields.io/badge/Flask-white?style=flat&logo=flask) ![OpenCV](https://img.shields.io/badge/OpenCV-blue?style=flat&logo=opencv)
 
 **Key Achievements:**
 - Built and trained **CNN model** achieving **94.2% classification accuracy** across 15 disease categories
@@ -147,6 +176,15 @@ Vellore Institute of Technology (VIT) Bhopal | **CGPA: 8.81/10** | Nov 2022 - Pr
 
 ---
 
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mayankdl03&show_icons=true&theme=dark&hide_border=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mayankdl03&layout=compact&theme=dark&hide_border=true&langs_count=6)
+
+</div>
+
+---
+
 ## 📫 Get In Touch
 
 **Email:** [mayankdayal2022@vitbhopal.ac.in](mailto:mayankdayal2022@vitbhopal.ac.in) | [mayankdl203@gmail.com](mailto:mayankdl203@gmail.com)  
@@ -158,12 +196,8 @@ Vellore Institute of Technology (VIT) Bhopal | **CGPA: 8.81/10** | Nov 2022 - Pr
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mayankdl03&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-</div>
-
-<div align="center">
-
 **Open to:** Enterprise Tech Consulting • Full-Stack Development Opportunities • Cloud Architecture Projects • AI/ML Integration
+
+**Building resilient, enterprise-grade solutions that scale.**
 
 </div>
