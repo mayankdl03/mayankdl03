@@ -176,12 +176,7 @@ Vellore Institute of Technology (VIT) Bhopal | **CGPA: 8.81/10** | Nov 2022 - Pr
 
 ---
 
-<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mayankdl03&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mayankdl03&layout=compact&theme=dark&hide_border=true&langs_count=6)
-
-</div>
 
 ---
 
