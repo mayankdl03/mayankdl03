@@ -182,8 +182,7 @@ Vellore Institute of Technology (VIT) Bhopal | **CGPA: 8.81/10** | Nov 2022 - Pr
 
 ## 📫 Get In Touch
 
-**Email:** [mayankdayal2022@vitbhopal.ac.in](mailto:mayankdayal2022@vitbhopal.ac.in) | [mayankdl203@gmail.com](mailto:mayankdl203@gmail.com)  
-**Phone:** [+91 7845993975](tel:+917845993975)  
+**Email:**  [mayankdl203@gmail.com](mailto:mayankdl203@gmail.com)  
 **GitHub:** [@mayankdl03](https://github.com/mayankdl03)  
 **LinkedIn:** [Mayank Dayal](https://linkedin.com/in/mayank-dayal-b1003a247)
 
